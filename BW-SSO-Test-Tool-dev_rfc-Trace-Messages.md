@@ -25,6 +25,7 @@ _Possible Causes and Resolution_
 The SNC_LIB directory contains the wrong version of sapcrypto.dll. The BWSSOTestTool should provide a configuration warning in this case. 
 
 Steps to get the correct version of sapcrypto.dll: 
+
 0. Go to the SAP support site
 1. Click "Download Software"
 2. Search "sapcryptolib"
