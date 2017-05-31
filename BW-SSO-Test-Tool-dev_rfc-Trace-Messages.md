@@ -15,14 +15,14 @@ These are messages encountered during the connection attempt when running the to
 
 _Possible Causes and Resolution_
 
-This can happen if the SNC_LIB environment variable has the wrong value (but the BWSSOTestTool should provide a simple warning in this case), or if the directory it points to is empty. 
+This can happen if the SNC_LIB environment variable has the wrong value. The BWSSOTestTool should provide a configuration warning in this case. 
 
 
 ### Unable to load GSS-API DLL named "C:\Program Files\SAP\Crypto\sapcrypto.dll"
 
 _Possible Causes and Resolution_
 
-The SNC_LIB directory contains the wrong version of sapcrypto.dll. The BWSSOTestTool should provide a simple warning in this case. 
+The SNC_LIB directory contains the wrong version of sapcrypto.dll. The BWSSOTestTool should provide a configuration warning in this case. 
 
 Steps to get the correct version of sapcrypto.dll: 
 0. Go to the SAP support site
