@@ -93,7 +93,9 @@ _Possible Causes and Resolution_
 
 This can be caused by an incorrect value for SNC Name in the connection definition specified in SAP Logon. 
 
-![SAPLogon_SNCName.png]([[images/SAPLogon_SNCName.png]])
+Here's an example where the failure occurs. The correct Distinguished Name (DN) for the "|SSO|Tableau's SAP Server A4H" BW instance is "p:CN=SapServiceA4H", but in the connection definition in SAP Logon the SNC Name is entered with an "x" at the end. Removing the "x" resolves the problem. 
+
+[[images/SAPLogon_SNCName.png]]
 
 _Additional Message Content_
     
