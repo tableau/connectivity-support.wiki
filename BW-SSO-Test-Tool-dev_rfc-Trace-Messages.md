@@ -2,24 +2,25 @@
 
 # Kerberos-Based SSO
 
+These are messages encountered during the connection attempt when running the tool without the "-t y" option. 
 
 
 # Delegation via Server Side Trust
 
-These are messages encountered when running the tool with the "-t y" option. 
+These are messages encountered during the connection attempt when running the tool with the "-t y" option. 
 
 
 
 ### SYSTEM_FAILURE during connect: Incomplete logon data.
 
-Possible Causes and Resolution
+_Possible Causes and Resolution_
 
 This can happen if the SNC_LIB environment variable has the wrong value (but the BWSSOTestTool should provide a simple warning in this case), or if the directory it points to is empty. 
 
 
 ### Unable to load GSS-API DLL named "C:\Program Files\SAP\Crypto\sapcrypto.dll"
 
-Possible Causes and Resolution
+_Possible Causes and Resolution_
 
 The SNC_LIB directory contains the wrong version of sapcrypto.dll. The BWSSOTestTool should provide a simple warning in this case. 
 
@@ -31,7 +32,7 @@ Steps to get the correct version of sapcrypto.dll:
 4. Copy this .SAR file to C:\Program Files\SAP\Crypto folder
 5. Use the SAPCAR utility to expand the .SAR file in this folder
 
-Additional Message Content
+_Additional Message Content_
     
     Error during connect: 
     LOCATION    CPIC (TCP/IP) on local host ******** with Unicode
@@ -54,31 +55,31 @@ Additional Message Content
 
 ### Miscellaneous failure \ A2210210:Verification of own certificate by server faile
 
-Possible Causes and Resolution
+_Possible Causes and Resolution_
 
-This can happen if you generate the certificates sapgen from one version of sapcrypto, then change the version of sapcrypto. It is necessary to regenerate the certificates using sapgen from the current version of sapcrypto. 
+This can happen if you generate the certificates using sapgen from one version of sapcrypto, then change the version of sapcrypto. It is necessary to regenerate the certificates using sapgen from the current version of sapcrypto. 
 
-Additional Message Content
+_Additional Message Content_
     
-Error during connect: 
-LOCATION    CPIC (TCP/IP) with Unicode
-ERROR       GSS-API(maj): Miscellaneous failure
-            GSS-API(min): A2210210:Verification of own certificate by
-            server faile
-            target="p:CN=svcsapkrbqb3@COLUMBIA.CSC"
-TIME        Fri May 26 10:40:00 2017
-RELEASE     742
-COMPONENT   SNC (Secure Network Communication)
-VERSION     6
-RC          -4
-MODULE      D:/depot/bas/742_REL/src/krn/snc/sncxxall.c
-LINE        3604
-DETAIL      SncPEstablishContext
-SYSTEM CALL gss_init_sec_context
-COUNTER     4
-
+    Error during connect: 
+    LOCATION    CPIC (TCP/IP) with Unicode
+    ERROR       GSS-API(maj): Miscellaneous failure
+                GSS-API(min): A2210210:Verification of own certificate by
+                server faile
+                target="p:CN=svcsapkrbqb3@COLUMBIA.CSC"
+    TIME        Fri May 26 10:40:00 2017
+    RELEASE     742
+    COMPONENT   SNC (Secure Network Communication)
+    VERSION     6
+    RC          -4
+    MODULE      D:/depot/bas/742_REL/src/krn/snc/sncxxall.c
+    LINE        3604
+    DETAIL      SncPEstablishContext
+    SYSTEM CALL gss_init_sec_context
+    COUNTER     4
+    
 
 ### ABAP Message during connect: Could not find a suitable SAP user for the SNC name of the caller
 
-Possible Causes and Resolution
+_Possible Causes and Resolution_
 
