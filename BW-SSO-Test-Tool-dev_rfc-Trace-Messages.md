@@ -2,12 +2,12 @@
 
 # Kerberos-Based SSO
 
-These are messages encountered during the connection attempt when running the tool without the "-t y" option. 
+These are messages encountered during the connection attempt when running the tool without the `-t y` option. 
 
 
 # Delegation via Server Side Trust
 
-These are messages encountered during the connection attempt when running the tool with the "-t y" option. 
+These are messages encountered during the connection attempt when running the tool with the `-t y` option. 
 
 
 
