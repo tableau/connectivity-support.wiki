@@ -1,6 +1,3 @@
-# dev_rfc_nnn.trc diagnostic messages
-
-
 ## SYSTEM_FAILURE during connect: Incomplete logon data.
 
 
