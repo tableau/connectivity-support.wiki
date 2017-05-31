@@ -1,11 +1,11 @@
 
 
-# Kerberos-Based SSO
+# Tableau Desktop: Kerberos-Based SSO
 
 These are messages encountered during the connection attempt when running the tool without the `-t y` option. 
 
 
-# Delegation via Server Side Trust
+# Tableau Server: Delegation via Server Side Trust
 
 These are messages encountered during the connection attempt when running the tool with the `-t y` option. 
 
@@ -84,3 +84,32 @@ _Additional Message Content_
 
 _Possible Causes and Resolution_
 
+
+
+
+### Miscellaneous failure \ A2200202:Actual server name differs from requested one
+
+_Possible Causes and Resolution_
+
+This can be caused by an incorrect value for SNC Name in the connection definition specified in SAP Logon. 
+
+
+
+_Additional Message Content_
+    
+Error during connect: 
+LOCATION    CPIC (TCP/IP) with Unicode
+ERROR       GSS-API(maj): Miscellaneous failure
+            GSS-API(min): A2200202:Actual server name differs from
+            requested one.
+            target="p:CN=SapServiceA4Hx"
+TIME        Wed May 31 14:52:57 2017
+RELEASE     742
+COMPONENT   SNC (Secure Network Communication)
+VERSION     6
+RC          -4
+MODULE      D:/depot/bas/742_REL/src/krn/snc/sncxxall.c
+LINE        3604
+DETAIL      SncPEstablishContext
+SYSTEM CALL gss_init_sec_context
+COUNTER     4
