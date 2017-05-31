@@ -93,7 +93,7 @@ _Possible Causes and Resolution_
 
 This can be caused by an incorrect value for SNC Name in the connection definition specified in SAP Logon. 
 
-
+![SAPLogon_SNCName.png]([[images/SAPLogon_SNCName.png]])
 
 _Additional Message Content_
     
