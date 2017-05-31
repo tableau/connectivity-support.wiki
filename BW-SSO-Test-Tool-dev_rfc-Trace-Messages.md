@@ -67,7 +67,7 @@ _Additional Message Content_
     ERROR       GSS-API(maj): Miscellaneous failure
                 GSS-API(min): A2210210:Verification of own certificate by
                 server faile
-                target="p:CN=svcsapkrbqb3@COLUMBIA.CSC"
+                target="p:CN=********************"
     TIME        Fri May 26 10:40:00 2017
     RELEASE     742
     COMPONENT   SNC (Secure Network Communication)
