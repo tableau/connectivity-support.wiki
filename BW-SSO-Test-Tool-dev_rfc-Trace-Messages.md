@@ -1,9 +1,26 @@
-## SYSTEM_FAILURE during connect: Incomplete logon data.
 
 
-## Unable to load GSS-API DLL named "C:\Program Files\SAP\Crypto\sapcrypto.dll"
+# Kerberos-Based SSO
+
+
+
+# Delegation via Server Side Trust
+
+These are messages encountered when running the tool with the "-t y" option. 
+
+### SYSTEM_FAILURE during connect: Incomplete logon data.
+
+Possible Causes and Resolution
+
+
+### Unable to load GSS-API DLL named "C:\Program Files\SAP\Crypto\sapcrypto.dll"
+
+Possible Causes and Resolution
+
+
 
 Additional Message Content
+    
     Error during connect: 
     LOCATION    CPIC (TCP/IP) on local host ******** with Unicode
     ERROR       SncPDLInit()==SNCERR_INIT
@@ -21,6 +38,9 @@ Additional Message Content
                 not a valid Win32 application."
     SYSTEM CALL LoadLibrary
     COUNTER     3
+    
 
+### ABAP Message during connect: Could not find a suitable SAP user for the SNC name of the caller
 
-## ABAP Message during connect: Could not find a suitable SAP user for the SNC name of the caller
+Possible Causes and Resolution
+
