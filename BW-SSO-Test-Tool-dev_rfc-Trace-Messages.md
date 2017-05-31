@@ -52,6 +52,32 @@ Additional Message Content
     COUNTER     3
     
 
+### Miscellaneous failure \ A2210210:Verification of own certificate by server faile
+
+Possible Causes and Resolution
+
+This can happen if you generate the certificates sapgen from one version of sapcrypto, then change the version of sapcrypto. It is necessary to regenerate the certificates using sapgen from the current version of sapcrypto. 
+
+Additional Message Content
+    
+Error during connect: 
+LOCATION    CPIC (TCP/IP) with Unicode
+ERROR       GSS-API(maj): Miscellaneous failure
+            GSS-API(min): A2210210:Verification of own certificate by
+            server faile
+            target="p:CN=svcsapkrbqb3@COLUMBIA.CSC"
+TIME        Fri May 26 10:40:00 2017
+RELEASE     742
+COMPONENT   SNC (Secure Network Communication)
+VERSION     6
+RC          -4
+MODULE      D:/depot/bas/742_REL/src/krn/snc/sncxxall.c
+LINE        3604
+DETAIL      SncPEstablishContext
+SYSTEM CALL gss_init_sec_context
+COUNTER     4
+
+
 ### ABAP Message during connect: Could not find a suitable SAP user for the SNC name of the caller
 
 Possible Causes and Resolution
