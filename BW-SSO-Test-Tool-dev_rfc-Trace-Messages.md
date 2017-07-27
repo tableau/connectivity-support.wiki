@@ -126,21 +126,20 @@ The BW server is down or otherwise unreachable.
 
 _Additional Message Content_
 
-<< RfcOpenConnection returned RFC_COMMUNICATION_FAILURE
-        RFC_ERROR_INFO.key: RFC_COMMUNICATION_FAILURE
-        RFC_ERROR_INFO.message:
-LOCATION    CPIC (TCP/IP) on local host sapssoserver with Unicode
-ERROR       partner '**********' not reached
-TIME        Thu Jul 27 15:11:30 2017
-RELEASE     742
-COMPONENT   NI (network interface)
-VERSION     40
-RC          -10
-MODULE      D:/depot/bas/742_REL/src/base/ni/nixxi.cpp
-LINE        3324
-DETAIL      NiPConnect2: **********
-SYSTEM CALL connect
-ERRNO       10061
-ERRNO TEXT  WSAECONNREFUSED: Connection refused
-COUNTER     2
-
+    << RfcOpenConnection returned RFC_COMMUNICATION_FAILURE
+            RFC_ERROR_INFO.key: RFC_COMMUNICATION_FAILURE
+            RFC_ERROR_INFO.message:
+    LOCATION    CPIC (TCP/IP) on local host sapssoserver with Unicode
+    ERROR       partner '**********' not reached
+    TIME        Thu Jul 27 15:11:30 2017
+    RELEASE     742
+    COMPONENT   NI (network interface)
+    VERSION     40
+    RC          -10
+    MODULE      D:/depot/bas/742_REL/src/base/ni/nixxi.cpp
+    LINE        3324
+    DETAIL      NiPConnect2: **********
+    SYSTEM CALL connect
+    ERRNO       10061
+    ERRNO TEXT  WSAECONNREFUSED: Connection refused
+    COUNTER     2
