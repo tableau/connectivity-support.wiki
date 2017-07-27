@@ -143,3 +143,18 @@ _Additional Message Content_
     ERRNO       10061
     ERRNO TEXT  WSAECONNREFUSED: Connection refused
     COUNTER     2
+
+
+
+### ABAP Message during connect: Name or password is incorrect (repeat logon)
+
+_Possible Causes and Resolution_
+
+The specified user to impersonate does not exist in the BW instance. 
+
+_Additional Message Content_
+
+    << RfcOpenConnection returned RFC_LOGON_FAILURE
+            RFC_ERROR_INFO.key: RFC_LOGON_FAILURE
+            RFC_ERROR_INFO.message: Name or password is incorrect (repeat logon)
+
